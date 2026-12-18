@@ -307,3 +307,8 @@ input, select, textarea { letter-spacing: 0; }
 .gira-card-image img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: center 35%; }
 .gira-card-content { padding: .9rem 1rem 1rem; }
 @media (max-width: 700px) { .gira-card-image { aspect-ratio: 16 / 9; } }
+
+.brand-emblem{width:40px;height:40px;object-fit:contain;flex:none}
+.portal-home{text-decoration:none}
+.site-header{background:#fff}
+@media(max-width:560px){.site-header,.site-nav{flex-wrap:wrap}.site-header{gap:.4rem}.portal-home{font-size:.83rem}}
